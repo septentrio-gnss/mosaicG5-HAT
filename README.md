@@ -76,12 +76,13 @@ Different versions of the mosaic-G5 are available to suit various applications, 
 
 | Features     | [mosaic-G5 P1](https://www.septentrio.com/en/products/gnss-receivers/gnss-receiver-modules/mosaic-g5-p1) | [mosaic-G5 P3](https://www.septentrio.com/en/products/gnss-receivers/gnss-receiver-modules/mosaic-G5-P3) | [mosaic-G5 P3H](https://www.septentrio.com/en/products/gnss-receivers/gnss-receiver-modules/mosaic-G5-P3H) |[mosaic-G5 P6](https://www.septentrio.com/en/products/gnss-receivers/gnss-receiver-modules/mosaic-G5-P6) | [mosaic-G5 P8](https://www.septentrio.com/en/products/gnss-receivers/gnss-receiver-modules/mosaic-g5-p8) |
 |--------------|--------------|--------------|---------------|---------------|---------------|
-| Functionality|High-precision positioning   |High-precision positioning |Positioning + Heading|Positioning + Heading | Positioning + Heading|
-| Use case     |Robotics (e.g robotic mowers), GIS devices |UAV, Commercial mowers, Industrial Robotics, Survey, Marine navigation | Marine navigation, Machine control, Autonomous vehicles,  Survey | Autonomous vehicles, Marine navigation, Machine control, Survey | High-end autonomous systems, Robotics, Marine navigation, Survey, Machine control |          
+| Functionality|High-precision positioning   |High-precision positioning |High-precision Positioning + Heading|High-precision Positioning + Heading | High-precision Positioning + Heading with top resilience|
+| Use case     |Robotics (e.g robotic mowers), GIS devices |UAV, Commercial mowers, Industrial Robotics, Survey, Marine navigation | Marine navigation, Machine control, Autonomous vehicles,  Survey | Autonomous vehicles, Marine navigation, Machine control, Survey | Defense, High-end autonomous systems, Robotics, Marine navigation, Survey, Machine control |          
 | GNSS bands   | Triple-band  | Quad-band    | Quad-band     |Quad-band |Quad-band  |
 | RTK support  | Yes          | Yes          | Yes           |Yes       |Yes        |
 | Dual antenna |    No        |  No          | Yes           |Yes       |Yes        |
 | Heading      |     NO       |   No         | Yes           |Yes       |Yes        |
+| Anti-jamming and anti-spoofing Resilience (AIM+)     |     Basic       |   Advanced         | Advanced           |Premium       | Ultra  (unique top resilience)      |
 
 
 
